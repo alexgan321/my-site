@@ -1,1 +1,4 @@
-alert('JS подключен и работает!');
+document.getElementById('btn').onclick = function() {
+	alert('Отлично! HTML, CSS и JS работают вместе!');
+};
+
