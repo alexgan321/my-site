@@ -7,6 +7,7 @@ body {
 	align-items: center;
 	min-height: 100vh;
 	margin: 0;
+	transition: background-color 0.3s, color 0.3s;
 }
 .card {
 	background-color: #21252b;
@@ -14,6 +15,13 @@ body {
 	border-radius: 12px;
 	text-align: center;
 	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+	transition: background-color 0.3s, box-shadow 0.3s;
+}
+.buttons {
+	display: flex;
+	gap: 12px;
+	justify-content: center;
+	margin-top: 15px;
 }
 button {
 	background-color: #61afef;
@@ -24,5 +32,29 @@ button {
 	font-size: 16px;
 	font-weight: bold;
 	cursor: pointer;
-	margin-top: 10px;
+	transition: transform 0.1s, opacity 0.2s;
+}
+button:hover {
+	opacity: 0.9;
+}
+button:active {
+	transform: scale(0.96);
+}
+button.secondary {
+	background-color: #3e4451;
+	color: #ffffff;
+}
+
+/* Стили светлой темы */
+body.light {
+	background-color: #f0f2f5;
+	color: #1c1e21;
+}
+body.light .card {
+	background-color: #ffffff;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+body.light button.secondary {
+	background-color: #e4e6eb;
+	color: #1c1e21;
 }
